@@ -1,0 +1,175 @@
+Machine Learning & Deep Learning Course Outline
+
+2
+Module 1: Python Fundamentals (Beginner to Advanced)
+
+3
+Introduction to Python
+
+4
+Variables, Data Types & Operators
+
+5
+Conditional Statements & Loops
+
+6
+Functions & Modules
+
+7
+File Handling
+
+8
+Object-Oriented Programming (OOP)
+
+9
+Working with APIs
+
+10
+Module 2: Data Analysis with NumPy & Pandas
+
+11
+Introduction to Data Analysis
+
+12
+NumPy Arrays & Operations
+
+13
+Data Manipulation with Pandas
+
+14
+Data Cleaning & Preprocessing
+
+15
+Handling Missing Data
+
+16
+Data Aggregation & Grouping
+
+17
+Module 3: Data Visualization with Matplotlib
+
+18
+Basics of Data Visualization
+
+19
+Line, Bar, Pie & Scatter Charts
+
+20
+Customizing Graphs
+
+21
+Visualizing Real-world Datasets
+
+22
+Introduction to Seaborn (optional add-on)
+
+23
+Module 4: Introduction to Machine Learning
+
+24
+What is Machine Learning?
+
+25
+Types: Supervised, Unsupervised, Reinforcement Learning
+
+26
+ML Workflow & Model Lifecycle
+
+27
+Training vs Testing Data
+
+28
+Module 5: Supervised Learning Algorithms
+
+29
+Linear Regression
+
+30
+Logistic Regression
+
+31
+Decision Trees
+
+32
+Random Forest
+
+33
+K-Nearest Neighbors (KNN)
+
+34
+Model Evaluation Metrics
+
+35
+Module 6: Unsupervised Learning
+
+36
+Clustering (K-Means)
+
+37
+Hierarchical Clustering
+
+38
+Dimensionality Reduction (PCA)
+
+39
+Module 7: Neural Networks
+
+40
+Introduction to Neural Networks
+
+41
+Perceptron & Activation Functions
+
+42
+Forward & Backpropagation
+
+43
+Building Basic Neural Networks
+
+44
+Module 8: Deep Learning
+
+45
+Introduction to Deep Learning
+
+46
+Artificial Neural Networks (ANN)
+
+47
+Convolutional Neural Networks (CNN)
+
+48
+Recurrent Neural Networks (RNN)
+
+49
+Using frameworks (TensorFlow / PyTorch basics)
+
+50
+Module 9: Projects & Practical Implementation
+
+51
+Real-world ML Projects
+
+52
+Data Analysis Project
+
+53
+Model Building & Deployment Basics
+
+54
+Final Capstone Project
+
+55
+Course Highlights
+
+56
+Duration: 9 Months
+
+57
+Schedule: 3 Days/Week (1 Hour per Day)
+
+58
+Mode: Online
+
+59
+Hands-on Practice + Real Projects
